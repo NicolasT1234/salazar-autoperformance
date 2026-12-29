@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salazar AutoPerformance | Taller automotriz en La Estrella - Cajas y dirección hidráulica</title>
+<meta name="description" content="Taller automotriz Salazar AutoPerformance en La Estrella, Antioquia. Reparación de motores, culatas, cajas automáticas y manuales, cajas y bombas de dirección hidráulica, fallas eléctricas y carros que no encienden. Servicio a domicilio en Itagüí, Sabaneta, La Estrella, Envigado y El Poblado.">
+<meta name="theme-color" content="#1C1C1E">
+<meta property="og:title" content="Salazar AutoPerformance - Taller automotriz">
+<meta property="og:description" content="Especialistas en cajas automáticas, manuales y dirección hidráulica. Servicio a domicilio. Agenda tu cita por WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231C1C1E'/%3E%3Cpath d='M16 70 A34 34 0 0 1 84 70' fill='none' stroke='%233A3A3C' stroke-width='9' stroke-linecap='round'/%3E%3Cpath d='M16 70 A34 34 0 0 1 74 46' fill='none' stroke='%23FFC300' stroke-width='9' stroke-linecap='round'/%3E%3Cline x1='50' y1='70' x2='70' y2='50' stroke='white' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='70' r='7' fill='%23FFC300'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Taller Automotriz Salazar AutoPerformance",
+  "telephone": "+57 315 201 6915",
+  "address": {"@type": "PostalAddress", "streetAddress": "Calle 79B Sur # 50-209", "addressLocality": "La Estrella", "addressRegion": "Antioquia", "addressCountry": "CO"},
+  "email": "gerardouslzr@gmail.com",
+  "openingHours": "Mo-Sa 08:00-17:30",
+  "sameAs": ["https://www.instagram.com/tallerautosalazar", "https://www.tiktok.com/@luis.salazar871", "https://www.facebook.com/share/1EuHXXDWnK/"],
+  "areaServed": ["Itagüí", "Sabaneta", "La Estrella", "Envigado", "El Poblado"],
+  "description": "Reparación de motores, culatas, cajas automáticas y manuales, cajas y bombas de dirección hidráulica, fallas eléctricas y electrónicas. Servicio a domicilio."
+}
+</script>
+<style>
+:root{
+  --ink:#1C1C1E; --ink-2:#232326; --ink-3:#2C2C2F; --line:#3A3A3C;
+  --yellow:#FFC300; --yellow-dark:#8A6400; --red:#FF453A;
+  --paper:#F5F5F4; --white:#FFFFFF; --muted:#B8B8BC; --text:#2B2B2E;
+  --display:'Michroma', sans-serif; --cond:'Barlow Condensed', sans-serif; --body:'Barlow', system-ui, sans-serif;
+  --radius:14px; --max:1180px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--text);background:var(--paper)}
+img,svg{display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.eyebrow{font-family:var(--cond);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:15px;color:var(--yellow-dark);margin:0 0 10px}
+.dark .eyebrow{color:var(--yellow)}
+h1,h2,h3{margin:0;line-height:1.15;color:var(--ink)}
+h2{font-family:var(--cond);font-weight:700;font-size:clamp(34px,5vw,50px);text-transform:uppercase;letter-spacing:.01em}
+.dark h1,.dark h2,.dark h3{color:var(--white)}
+section{padding:84px 0;scroll-margin-top:70px}
+.checker{height:14px;background:repeating-conic-gradient(var(--white) 0 25%, var(--ink) 0 50%) 0 0/14px 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:10px;font-family:var(--cond);font-weight:700;font-size:20px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s, background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-yellow{background:var(--yellow);color:var(--ink)}
+.btn-yellow:hover{background:#FFD23F}
+.btn-ghost{border-color:var(--white);color:var(--white);background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn svg{width:22px;height:22px}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:var(--ink);border-bottom:3px solid var(--yellow)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--white)}
+.brand-name{display:flex;flex-direction:column;line-height:1}
+.brand-name b{font-family:var(--display);font-weight:400;font-size:19px;letter-spacing:.14em}
+.brand-name span{font-family:var(--cond);font-weight:700;font-size:11px;letter-spacing:.42em;color:var(--yellow);margin-top:5px}
+.menu{display:flex;align-items:center;gap:26px}
+.menu a{font-family:var(--cond);font-weight:600;font-size:18px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--white)}
+.menu a:hover{color:var(--yellow)}
+.menu .btn{min-height:44px;font-size:17px;padding:0 18px;color:var(--ink)}
+.menu-toggle{display:none;background:none;border:0;color:var(--white);width:48px;height:48px;cursor:pointer;padding:10px}
+@media (max-width:900px){
+  .menu-toggle{display:block}
+  .menu{display:none;position:absolute;left:0;right:0;top:73px;background:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:8px 22px 22px;border-bottom:3px solid var(--yellow)}
+  .menu.open{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .menu .btn{margin-top:14px;border-bottom:0}
+}
+
+/* Hero */
+.hero{position:relative;background:repeating-linear-gradient(45deg,#222224 0 5px,var(--ink) 5px 10px);color:var(--white);padding:76px 0 90px;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:40px;width:10px;height:260px;background:var(--yellow);transform:skewX(-22deg);box-shadow:-22px 0 0 var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-family:var(--cond);font-weight:700;font-size:clamp(42px,6.4vw,76px);line-height:1;text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.hero p.lead{font-size:20px;color:#DCDCDF;max-width:600px;margin:22px 0 30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.facts{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:34px;padding:0;list-style:none}
+.facts li{display:flex;align-items:center;gap:10px;font-family:var(--cond);font-size:19px;font-weight:600;color:var(--white)}
+.facts svg{width:24px;height:24px;flex:none}
+.gauge-card{background:var(--ink-2);border:1px solid var(--line);border-radius:22px;padding:34px 30px 30px;text-align:center}
+.gauge-card .logo-big{width:100%;max-width:300px;margin:0 auto}
+.gauge-card .wm{font-family:var(--display);font-size:clamp(26px,3.2vw,36px);letter-spacing:.14em;margin-top:18px;color:var(--white)}
+.gauge-card .sub{font-family:var(--cond);font-weight:700;letter-spacing:.42em;color:var(--yellow);font-size:16px;margin-top:8px}
+.gauge-card .tag{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-family:var(--cond);font-size:18px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+@media (max-width:900px){.hero::after{display:none}.hero-grid{grid-template-columns:1fr}.gauge-card{order:-1;padding:26px 20px}.gauge-card .logo-big{max-width:200px}.hero{padding-top:44px}}
+
+/* Specialty band */
+.special{background:var(--yellow);padding:46px 0}
+.special .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.special h2{font-size:clamp(28px,4vw,40px)}
+.special p{margin:6px 0 0;font-size:19px;color:var(--ink);max-width:640px}
+.special .btn{background:var(--ink);color:var(--white)}
+
+/* Services */
+.section-head{max-width:720px;margin-bottom:42px}
+.section-head p{margin:14px 0 0;font-size:19px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svc{background:var(--white);border:1px solid #E2E2E0;border-radius:var(--radius);padding:26px 22px;position:relative}
+.svc.star{background:var(--ink);border-color:var(--ink);color:#DCDCDF}
+.svc.star h3{color:var(--white)}
+.svc .ico{width:52px;height:52px;border-radius:12px;background:var(--yellow);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.svc .ico svg{width:28px;height:28px}
+.svc h3{font-family:var(--cond);font-size:25px;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
+.svc p{margin:8px 0 0;font-size:16px}
+.badge{position:absolute;top:18px;right:18px;font-family:var(--cond);font-weight:700;font-size:13px;letter-spacing:.14em;background:var(--yellow);color:var(--ink);padding:3px 9px;border-radius:6px}
+.more-title{font-family:var(--cond);font-weight:700;font-size:26px;text-transform:uppercase;margin:52px 0 18px;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0}
+.chips li{display:flex;align-items:center;gap:10px;background:var(--white);border:1px solid #E2E2E0;border-radius:999px;padding:10px 18px;font-weight:500}
+.chips li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 3px var(--ink)}
+@media (max-width:1000px){.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.svc-grid{grid-template-columns:1fr}}
+
+/* About */
+.about{background:var(--ink);color:#DCDCDF}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.about p{font-size:18px}
+.big-num{display:flex;align-items:baseline;gap:14px;margin:6px 0 26px}
+.big-num b{font-family:var(--display);font-weight:400;font-size:clamp(64px,9vw,104px);line-height:1;color:var(--yellow)}
+.big-num span{font-family:var(--cond);font-size:22px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--white);line-height:1.2}
+.pillars{display:grid;gap:14px}
+.pillar{display:flex;gap:16px;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.pillar svg{width:30px;height:30px;flex:none;margin-top:2px}
+.pillar h3{font-family:var(--cond);font-size:22px;font-weight:700;text-transform:uppercase}
+.pillar p{margin:4px 0 0;font-size:16px}
+@media (max-width:900px){.about-grid{grid-template-columns:1fr;gap:36px}}
+
+/* Warranty */
+.war-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.war{background:var(--white);border-radius:var(--radius);padding:28px 24px;border-top:6px solid var(--yellow);box-shadow:0 1px 0 #E2E2E0}
+.war.note{border-top-color:var(--ink)}
+.war h3{font-family:var(--cond);font-size:24px;font-weight:700;text-transform:uppercase}
+.war p{margin:10px 0 0;font-size:16px}
+@media (max-width:900px){.war-grid{grid-template-columns:1fr}}
+
+/* Zones */
+.zones{background:#ECECEA}
+.zone-wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.zone-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0}
+.zone-list li{display:flex;align-items:center;gap:12px;background:var(--white);border-radius:12px;padding:16px 18px;font-family:var(--cond);font-size:22px;font-weight:700;text-transform:uppercase;color:var(--ink)}
+.zone-list li.main{background:var(--ink);color:var(--white)}
+.zone-list svg{width:24px;height:24px;flex:none}
+.zone-note{font-size:16px;margin-top:16px;color:#555}
+@media (max-width:900px){.zone-wrap{grid-template-columns:1fr}}
+@media (max-width:420px){.zone-list{grid-template-columns:1fr}}
+
+/* Booking */
+.book{background:repeating-linear-gradient(45deg,#222224 0 5px,var(--ink) 5px 10px);color:#DCDCDF}
+.book-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.steps{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:16px;counter-reset:s}
+.steps li{display:flex;gap:16px;align-items:flex-start;font-size:17px}
+.steps li::before{counter-increment:s;content:counter(s);flex:none;width:38px;height:38px;border-radius:50%;background:var(--yellow);color:var(--ink);font-family:var(--cond);font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+form{background:var(--white);color:var(--text);border-radius:20px;padding:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+label{font-family:var(--cond);font-weight:700;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:#F7F7F6;border:1.5px solid #CFCFCF;border-radius:10px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:100px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--yellow);outline-offset:1px;border-color:var(--ink)}
+.radio-row{display:flex;gap:10px}
+.radio-row label{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border:1.5px solid #CFCFCF;border-radius:10px;cursor:pointer;background:#F7F7F6;text-transform:none;letter-spacing:0;font-family:var(--body);font-weight:500;font-size:16px}
+.radio-row input{width:auto;min-height:0;accent-color:var(--ink)}
+.form-error{grid-column:1/-1;color:#B42318;font-weight:600;margin:0;min-height:0}
+form .btn{grid-column:1/-1;width:100%}
+.form-hint{grid-column:1/-1;margin:0;font-size:14px;color:#555;text-align:center}
+@media (max-width:900px){.book-grid{grid-template-columns:1fr}}
+@media (max-width:560px){form{grid-template-columns:1fr;padding:22px}}
+
+/* Route */
+.route-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.address-box{display:flex;align-items:center;gap:16px;margin-top:22px;background:var(--yellow);border-radius:var(--radius);padding:18px 22px}
+.address-box svg{width:34px;height:34px;flex:none}
+.address-box span{display:block;font-family:var(--cond);font-weight:700;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.address-box strong{display:block;font-family:var(--cond);font-weight:700;font-size:clamp(26px,3.4vw,34px);line-height:1.1;color:var(--ink)}
+.btn-dark{background:var(--ink);color:var(--white)}
+.btn-dark:hover{background:#000}
+.map-box{position:relative;border-radius:20px;overflow:hidden;border:4px solid var(--ink);background:#DADAD8;aspect-ratio:4/3;width:100%}
+.map-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--cond);font-weight:600;font-size:18px;color:#555}
+@media (max-width:900px){.route-grid{grid-template-columns:1fr;gap:30px}.map-box{aspect-ratio:auto;height:320px}}
+
+/* Location + footer */
+.loc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.loc-card{background:var(--white);border:1px solid #E2E2E0;border-radius:var(--radius);padding:26px 24px}
+.loc-card svg{width:30px;height:30px;margin-bottom:12px}
+.loc-card h3{font-family:var(--cond);font-size:22px;font-weight:700;text-transform:uppercase}
+.loc-card p{margin:6px 0 0}
+.social{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.social a{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:10px;background:var(--ink);color:var(--white);text-decoration:none;font-family:var(--cond);font-weight:700;font-size:19px;letter-spacing:.06em;text-transform:uppercase}
+.social a:hover{background:#000}
+.social svg{width:24px;height:24px}
+.foot .social{margin-top:0}
+.foot .social a{background:var(--ink-3)}
+.loc-card a{font-weight:600;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:3px;word-break:break-word}
+@media (max-width:900px){.loc{grid-template-columns:1fr}}
+footer{background:var(--ink);color:var(--muted);padding:44px 0 100px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
+.foot small{font-size:14px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:10px;background:var(--yellow);color:var(--ink);text-decoration:none;font-family:var(--cond);font-weight:700;font-size:19px;letter-spacing:.04em;padding:0 20px;min-height:56px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.fab svg{width:26px;height:26px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Salazar AutoPerformance, inicio">
+      <svg width="52" height="32" viewBox="0 0 100 62" aria-hidden="true">
+        <path d="M8 56 A42 42 0 0 1 92 56" fill="none" stroke="#3A3A3C" stroke-width="9" stroke-linecap="round"/>
+        <path d="M8 56 A42 42 0 0 1 79.7 26.3" fill="none" stroke="#FFC300" stroke-width="9" stroke-linecap="round"/>
+        <line x1="50" y1="56" x2="74" y2="32" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="50" cy="56" r="8" fill="#FFC300"/>
+      </svg>
+      <span class="brand-name"><b>SALAZAR</b><span>AUTOPERFORMANCE</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#garantia">Garantía</a>
+      <a href="#domicilio">Domicilios</a>
+      <a href="#como-llegar">Cómo llegar</a>
+      <a class="btn btn-yellow" href="#agendar">Agendar cita</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero dark" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Taller automotriz · La Estrella</p>
+        <h1>Especialistas en <em>cajas</em> y <em>dirección hidráulica</em></h1>
+        <p class="lead">Si tu carro no prende o ya pasó por varios talleres sin solución, tráelo. Tenemos más de 20 años de experiencia familiar en concesionarios Renault.</p>
+        <div class="hero-actions">
+          <a class="btn btn-yellow" href="#agendar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>
+            Agendar cita
+          </a>
+          <a class="btn btn-ghost" href="tel:+573152016915">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Llamar
+          </a>
+        </div>
+        <ul class="facts">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFC300" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Lunes a sábado, 8:00 a.m. a 5:30 p.m.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFC300" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l2-5a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 8l2 5v5h-2.5"/><path d="M5.5 18H3v-5h18"/><circle cx="7.5" cy="18" r="2"/><circle cx="16.5" cy="18" r="2"/></svg>Servicio a domicilio</li>
+        </ul>
+      </div>
+      <div class="gauge-card">
+        <svg class="logo-big" viewBox="0 0 100 62" role="img" aria-label="Logo Salazar AutoPerformance">
+          <path d="M8 56 A42 42 0 0 1 92 56" fill="none" stroke="#3A3A3C" stroke-width="7" stroke-linecap="round"/>
+          <path d="M8 56 A42 42 0 0 1 79.7 26.3" fill="none" stroke="#FFC300" stroke-width="7" stroke-linecap="round"/>
+          <line x1="50" y1="56" x2="74" y2="32" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="50" cy="56" r="6" fill="#FFC300"/>
+        </svg>
+        <div class="wm">SALAZAR</div>
+        <div class="sub">AUTOPERFORMANCE</div>
+        <div class="tag">Cajas · Dirección · Electricidad</div>
+      </div>
+    </div>
+  </section>
+  <div class="checker" aria-hidden="true"></div>
+
+  <div class="special">
+    <div class="wrap">
+      <div>
+        <h2>Cajas y bombas de dirección</h2>
+        <p>Es un servicio que muy pocos talleres hacen. Nosotros reparamos cajas de dirección hidráulica y bombas de dirección.</p>
+      </div>
+      <a class="btn" href="#agendar">Cotizar reparación</a>
+    </div>
+  </div>
+
+  <section id="servicios">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Servicios</p>
+        <h2>Lo que hacemos</h2>
+        <p>Nuestra especialidad son los motores, las cajas y la dirección. También hacemos el mantenimiento y las reparaciones que tu carro necesita.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc star">
+          <span class="badge">ESPECIALIDAD</span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div>
+          <h3>Cajas automáticas</h3>
+          <p>Diagnóstico y reparación de cajas automáticas.</p>
+        </article>
+        <article class="svc star">
+          <span class="badge">ESPECIALIDAD</span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v10M12 7v10M18 7v5H6"/></svg></div>
+          <h3>Cajas manuales</h3>
+          <p>Reparación de cajas sincrónicas o manuales.</p>
+        </article>
+        <article class="svc star">
+          <span class="badge">ESPECIALIDAD</span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 14.5V21M9.6 11.2L3.4 9.5M14.4 11.2l6.2-1.7"/></svg></div>
+          <h3>Cajas de dirección</h3>
+          <p>Reparación de cajas de dirección y cajas hidráulicas.</p>
+        </article>
+        <article class="svc star">
+          <span class="badge">ESPECIALIDAD</span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4 6 7.2 6 10.5A6 6 0 0 1 6 13.5C6 10.2 9 7 12 3z"/></svg></div>
+          <h3>Bombas de dirección</h3>
+          <p>Reparación de bombas de dirección hidráulica.</p>
+        </article>
+        <article class="svc star">
+          <span class="badge">ESPECIALIDAD</span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="13" height="10" rx="1.5"/><path d="M8 8V5h5v3M17 11h3v4h-3M4 12H2M8 18v2M13 18v2"/></svg></div>
+          <h3>Reparación de motores</h3>
+          <p>Reparación de motores, desde el diagnóstico hasta dejarlo funcionando.</p>
+        </article>
+        <article class="svc star">
+          <span class="badge">ESPECIALIDAD</span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v5H3zM7 12v4M12 12v4M17 12v4"/><circle cx="7" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+          <h3>Culatas y válvulas</h3>
+          <p>Reparación de culatas y asentamiento de válvulas.</p>
+        </article>
+      </div>
+      <h3 class="more-title">Además</h3>
+      <ul class="chips">
+        <li>Carros que no encienden</li>
+        <li>Fallas electrónicas</li>
+        <li>Cortos eléctricos</li>
+        <li>Clutch</li>
+        <li>Cambio de aceite</li>
+        <li>Afinaciones</li>
+        <li>Limpieza de inyectores diésel</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="about dark" id="nosotros">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow">Nosotros</p>
+        <h2>Tradición familiar en mecánica</h2>
+        <div class="big-num"><b>+20</b><span>años de experiencia<br>en concesionarios Renault</span></div>
+        <p>Nuestra historia empezó con el abuelo, que trabajó durante más de 20 años en concesionarios Renault. Ese conocimiento pasó de generación en generación, y hoy lo ponemos al servicio de tu carro.</p>
+        <p>Nos caracterizamos por resolver los casos difíciles: carros que no prenden o que ya pasaron por varios talleres sin solución.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FFC300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3L12 16.6 6.5 19.5l1-6.3L3 8.9 9 8z"/></svg>
+          <div><h3>Expertos en Renault</h3><p>Conocemos la marca a fondo por nuestra experiencia en concesionarios.</p></div>
+        </div>
+        <div class="pillar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FFC300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M8 9l1.5-4h5L16 9"/><circle cx="7.5" cy="17" r="1.6"/><circle cx="16.5" cy="17" r="1.6"/></svg>
+          <div><h3>Taxis</h3><p>Sabemos que tu taxi es tu trabajo. Atendemos taxis y te ayudamos a volver a rodar.</p></div>
+        </div>
+        <div class="pillar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FFC300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>
+          <div><h3>Todas las marcas</h3><p>Atendemos todo tipo de marcas. Para marcas con repuestos difíciles de conseguir, consúltanos antes.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="garantia">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Garantía</p>
+        <h2>Respondemos por nuestro trabajo</h2>
+      </div>
+      <div class="war-grid">
+        <div class="war">
+          <h3>Garantía total</h3>
+          <p>Damos garantía total en cada proceso que hacemos.</p>
+        </div>
+        <div class="war">
+          <h3>Repuestos garantizados</h3>
+          <p>Si nos dejas comprar los repuestos, también te damos garantía sobre ellos.</p>
+        </div>
+        <div class="war note">
+          <h3>Si traes tus repuestos</h3>
+          <p>Si el cliente trae los repuestos y la falla viene del repuesto y no de nuestro trabajo, la nueva mano de obra se cobra.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="zones" id="domicilio">
+    <div class="wrap zone-wrap">
+      <div>
+        <p class="eyebrow">Servicio a domicilio</p>
+        <h2>Vamos hasta donde estés</h2>
+        <p style="font-size:19px;margin:14px 0 0">Hacemos mucho servicio a domicilio. Trabajamos principalmente en Itagüí, Sabaneta y La Estrella, y también en zonas cercanas.</p>
+        <p class="zone-note">El valor del domicilio depende de la zona. Escríbenos y te lo confirmamos.</p>
+      </div>
+      <ul class="zone-list">
+        <li class="main"><svg viewBox="0 0 24 24" fill="none" stroke="#FFC300" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Itagüí</li>
+        <li class="main"><svg viewBox="0 0 24 24" fill="none" stroke="#FFC300" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Sabaneta</li>
+        <li class="main"><svg viewBox="0 0 24 24" fill="none" stroke="#FFC300" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>La Estrella</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Envigado</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>El Poblado</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Zonas cercanas</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="como-llegar">
+    <div class="wrap route-grid">
+      <div>
+        <p class="eyebrow">Nueva sede</p>
+        <h2>Cómo llegar al taller</h2>
+        <div class="address-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div>
+            <span>Dirección</span>
+            <strong>Calle 79B Sur # 50-209</strong>
+            <span style="letter-spacing:.04em;text-transform:none;font-size:17px;font-weight:600">La Estrella, Antioquia</span>
+          </div>
+        </div>
+        <p style="font-size:18px;margin:18px 0 0">Abre la ubicación en tu celular y deja que la aplicación te guíe hasta el taller. Si tienes dudas en el camino, escríbenos.</p>
+        <div class="hero-actions" style="margin-top:26px">
+          <a class="btn btn-yellow" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%2079B%20Sur%20%2350-209%2C%20La%20Estrella%2C%20Antioquia%2C%20Colombia" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>
+            Abrir en Google Maps
+          </a>
+          <a class="btn btn-dark" href="https://waze.com/ul?q=Calle%2079B%20Sur%2050-209%20La%20Estrella%20Antioquia&amp;navigate=yes" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>
+            Ir con Waze
+          </a>
+        </div>
+      </div>
+      <div class="map-box">
+        <span class="map-loading">Cargando mapa...</span>
+        <iframe title="Mapa de la ubicación del taller Salazar AutoPerformance" src="https://www.google.com/maps?q=Calle%2079B%20Sur%20%2350-209%2C%20La%20Estrella%2C%20Antioquia%2C%20Colombia&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="book dark" id="agendar">
+    <div class="wrap book-grid">
+      <div>
+        <p class="eyebrow">Agenda tu cita</p>
+        <h2>Agenda en menos de un minuto</h2>
+        <ol class="steps">
+          <li>Llena el formulario con los datos de tu carro y el servicio.</li>
+          <li>Al enviarlo se abre WhatsApp con tu solicitud lista.</li>
+          <li>Te confirmamos el día y la hora por el mismo chat.</li>
+        </ol>
+      </div>
+      <form id="cita" novalidate>
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="vehiculo">Marca y modelo</label>
+          <input id="vehiculo" name="vehiculo" placeholder="Ej: Renault Logan 2015" required>
+        </div>
+        <div class="field full">
+          <label for="servicio">Servicio</label>
+          <select id="servicio" name="servicio" required>
+            <option value="">Selecciona un servicio</option>
+            <option>Reparación de caja automática</option>
+            <option>Reparación de caja manual (sincrónica)</option>
+            <option>Caja de dirección / caja hidráulica</option>
+            <option>Bomba de dirección</option>
+            <option>Reparación de motor</option>
+            <option>Reparación de culata / asentar válvulas</option>
+            <option>Carro que no enciende</option>
+            <option>Falla electrónica o corto eléctrico</option>
+            <option>Clutch</option>
+            <option>Cambio de aceite</option>
+            <option>Afinación</option>
+            <option>Limpieza de inyectores diésel</option>
+            <option>Otro / no estoy seguro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fecha">Fecha</label>
+          <input id="fecha" name="fecha" type="date" required>
+        </div>
+        <div class="field">
+          <label for="hora">Hora</label>
+          <select id="hora" name="hora" required>
+            <option value="">Selecciona la hora</option>
+            <option>8:00 a.m.</option><option>9:00 a.m.</option><option>10:00 a.m.</option><option>11:00 a.m.</option>
+            <option>12:00 m.</option><option>1:00 p.m.</option><option>2:00 p.m.</option><option>3:00 p.m.</option><option>4:00 p.m.</option>
+          </select>
+        </div>
+        <div class="field full">
+          <span id="lugar-label" style="font-family:var(--cond);font-weight:700;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)">¿Dónde?</span>
+          <div class="radio-row" role="radiogroup" aria-labelledby="lugar-label">
+            <label><input type="radio" name="lugar" value="En el taller" checked> En el taller</label>
+            <label><input type="radio" name="lugar" value="A domicilio"> A domicilio</label>
+          </div>
+        </div>
+        <div class="field full" id="zona-field" hidden>
+          <label for="zona">Barrio o zona del domicilio</label>
+          <input id="zona" name="zona" placeholder="Ej: Sabaneta, barrio Calle Larga">
+        </div>
+        <div class="field full">
+          <label for="detalle">¿Qué le pasa al carro?</label>
+          <textarea id="detalle" name="detalle" placeholder="Cuéntanos la falla con tus palabras"></textarea>
+        </div>
+        <p class="form-error" id="form-error" role="alert"></p>
+        <button class="btn btn-yellow" type="submit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>
+          Enviar por WhatsApp
+        </button>
+        <p class="form-hint">Atendemos de lunes a sábado. Te confirmaremos la cita por WhatsApp.</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Contacto</p>
+        <h2>Encuéntranos</h2>
+      </div>
+      <div class="loc">
+        <div class="loc-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <h3>Nueva sede</h3>
+          <p id="direccion">Calle 79B Sur # 50-209, La Estrella.<br><a href="#como-llegar">Ver en el mapa</a></p>
+        </div>
+        <div class="loc-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <h3>Horario</h3>
+          <p>Lunes a sábado<br>8:00 a.m. a 5:30 p.m.</p>
+        </div>
+        <div class="loc-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          <h3>Contacto</h3>
+          <p><a href="https://wa.me/573152016915">WhatsApp 315 201 6915</a><br><a href="mailto:gerardouslzr@gmail.com">gerardouslzr@gmail.com</a></p>
+        </div>
+      </div>
+    <div class="social" aria-label="Redes sociales">
+        <a href="https://www.instagram.com/tallerautosalazar" target="_blank" rel="noopener" aria-label="Instagram de Salazar AutoPerformance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>Instagram</a>
+        <a href="https://www.facebook.com/share/1EuHXXDWnK/" target="_blank" rel="noopener" aria-label="Facebook de Salazar AutoPerformance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.2c2.7.2 4.6 2 5 4.8"/></svg>Facebook</a>
+        <a href="https://www.tiktok.com/@luis.salazar871" target="_blank" rel="noopener" aria-label="TikTok de Salazar AutoPerformance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>TikTok</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="checker" aria-hidden="true"></div>
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#inicio" aria-label="Volver al inicio">
+      <svg width="52" height="32" viewBox="0 0 100 62" aria-hidden="true">
+        <path d="M8 56 A42 42 0 0 1 92 56" fill="none" stroke="#3A3A3C" stroke-width="9" stroke-linecap="round"/>
+        <path d="M8 56 A42 42 0 0 1 79.7 26.3" fill="none" stroke="#FFC300" stroke-width="9" stroke-linecap="round"/>
+        <line x1="50" y1="56" x2="74" y2="32" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="50" cy="56" r="8" fill="#FFC300"/>
+      </svg>
+      <span class="brand-name"><b>SALAZAR</b><span>AUTOPERFORMANCE</span></span>
+    </a>
+    <div class="social" aria-label="Redes sociales">
+        <a href="https://www.instagram.com/tallerautosalazar" target="_blank" rel="noopener" aria-label="Instagram de Salazar AutoPerformance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>Instagram</a>
+        <a href="https://www.facebook.com/share/1EuHXXDWnK/" target="_blank" rel="noopener" aria-label="Facebook de Salazar AutoPerformance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.2c2.7.2 4.6 2 5 4.8"/></svg>Facebook</a>
+        <a href="https://www.tiktok.com/@luis.salazar871" target="_blank" rel="noopener" aria-label="TikTok de Salazar AutoPerformance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>TikTok</a>
+    </div>
+    <small>Taller Automotriz Salazar AutoPerformance · La Estrella, Antioquia · <span id="anio"></span></small>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/573152016915?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+(function(){
+  var WA = '573152016915';
+  var toggle = document.querySelector('.menu-toggle');
+  var menu = document.getElementById('menu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  menu.addEventListener('click', function(e){
+    if (e.target.tagName === 'A') { menu.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); }
+  });
+
+  document.getElementById('anio').textContent = new Date().getFullYear();
+
+  var fecha = document.getElementById('fecha');
+  var hoy = new Date();
+  var iso = function(d){ return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); };
+  fecha.min = iso(hoy);
+
+  var zonaField = document.getElementById('zona-field');
+  document.querySelectorAll('input[name="lugar"]').forEach(function(r){
+    r.addEventListener('change', function(){ zonaField.hidden = this.value !== 'A domicilio' || !this.checked; });
+  });
+
+  var form = document.getElementById('cita');
+  var err = document.getElementById('form-error');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = function(id){ return document.getElementById(id).value.trim(); };
+    var lugar = form.querySelector('input[name="lugar"]:checked').value;
+    if (!v('nombre') || !v('vehiculo') || !v('servicio') || !v('fecha') || !v('hora')) {
+      err.textContent = 'Completa nombre, vehículo, servicio, fecha y hora.'; return;
+    }
+    var partes = v('fecha').split('-');
+    var dia = new Date(+partes[0], +partes[1]-1, +partes[2]);
+    if (dia.getDay() === 0) { err.textContent = 'Los domingos no atendemos. Elige de lunes a sábado.'; return; }
+    if (lugar === 'A domicilio' && !v('zona')) { err.textContent = 'Indica el barrio o zona para el domicilio.'; return; }
+    err.textContent = '';
+    var fechaTxt = dia.toLocaleDateString('es-CO', { weekday:'long', day:'numeric', month:'long' });
+    var msg = 'Hola, quiero agendar una cita en Salazar AutoPerformance.\n\n' +
+      'Nombre: ' + v('nombre') + '\n' +
+      'Vehículo: ' + v('vehiculo') + '\n' +
+      'Servicio: ' + v('servicio') + '\n' +
+      'Fecha: ' + fechaTxt + '\n' +
+      'Hora: ' + v('hora') + '\n' +
+      'Lugar: ' + lugar + (lugar === 'A domicilio' ? ' (' + v('zona') + ')' : '') +
+      (v('detalle') ? '\nFalla: ' + v('detalle') : '');
+    window.location.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+  });
+})();
+</script>
+</body>
+</html>
